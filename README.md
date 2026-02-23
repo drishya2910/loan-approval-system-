@@ -136,7 +136,7 @@ reasons, and ensure regulatory compliance.
 
 <img width="397" height="905" alt="image" src="https://github.com/user-attachments/assets/9752307b-2d34-4c35-a91c-f4f22e30cb32" />
 
-<img width="1394" height="536" alt="Screenshot (96)" src="https://github.com/user-attachments/assets/0b76f099-f277-471f-a9d3-8e5357b4e3c2" />
+<img width="762" height="290" alt="2026-02-23 (7)" src="https://github.com/user-attachments/assets/faf96011-f00d-4b97-9d9e-b2055c1b577f" />
 
 <img width="765" height="540" alt="2026-02-23 (5)" src="https://github.com/user-attachments/assets/1a0e9943-87af-4c9c-a419-2cdfbc0b1e00" />
 
